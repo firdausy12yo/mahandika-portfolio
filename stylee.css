@@ -1,0 +1,29 @@
+
+/* .navbar{
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  z-index: 1;
+} */
+.jumbotron {
+  padding: 0;
+  padding-top: 2rem;
+  background-color: #d0acdc;
+}
+#project{
+    background-color: #d0acdc;
+}
+.footer{
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+a{
+  font-weight: bolder;
+  color: rgb(231, 160, 241);
+  
+}
+.contact{
+  background-color: #d0acdc;
+}
